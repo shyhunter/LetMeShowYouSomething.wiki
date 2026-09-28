@@ -1,6 +1,6 @@
 # LetMeShowYouSomething
 
-How the skill works, part by part, and what each part is for. For the exact rules, [PROTOCOL.md](https://github.com/shyhunter/LetMeShowYouSomething/blob/main/PROTOCOL.md)
+How the skill works, part by part, and what each part is for. For the exact rules, [PROTOCOL.md](https://github.com/shyhunter/LetMeShowYouSomething/blob/main/skills/letmeshowyousomething/PROTOCOL.md)
 is the authority; this wiki explains them in plain words.
 
 ## The round trip

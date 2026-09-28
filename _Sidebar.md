@@ -14,5 +14,5 @@
 **Elsewhere**
 - [Tutorial](https://shyhunter.github.io/LetMeShowYouSomething/tutorial.html)
 - [Examples](https://shyhunter.github.io/LetMeShowYouSomething/)
-- [PROTOCOL.md](https://github.com/shyhunter/LetMeShowYouSomething/blob/main/PROTOCOL.md)
+- [PROTOCOL.md](https://github.com/shyhunter/LetMeShowYouSomething/blob/main/skills/letmeshowyousomething/PROTOCOL.md)
 - [Discussions](https://github.com/shyhunter/LetMeShowYouSomething/discussions)

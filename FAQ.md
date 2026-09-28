@@ -41,7 +41,7 @@ point at a box in the diagram.
 
 **Which agents does it work with?**
 Any agent that can write files and run Node. It has been run with Claude Code, Codex and Hermes. The file format is open
-([PROTOCOL.md](https://github.com/shyhunter/LetMeShowYouSomething/blob/main/PROTOCOL.md)), so any tool can write a review or read the answers.
+([PROTOCOL.md](https://github.com/shyhunter/LetMeShowYouSomething/blob/main/skills/letmeshowyousomething/PROTOCOL.md)), so any tool can write a review or read the answers.
 
 **What does it cost?**
 The skill is free and open source, with no paid version. Making a review uses your agent's model like any other task;
